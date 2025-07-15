@@ -30,7 +30,7 @@ high-quality conversions from Subversion to any supported DVCS.
 
 %prep
 %setup -q
-%patch0 -p1
+%patch -P0 -p1
 
 %build
 %{__make}
