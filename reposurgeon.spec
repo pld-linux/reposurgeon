@@ -1,7 +1,7 @@
 Summary:	VCS repository manipulation tool
 Name:		reposurgeon
 Version:	3.36
-Release:	2
+Release:	3
 License:	BSD
 Group:		Development/Tools
 Source0:	http://www.catb.org/~esr/reposurgeon/%{name}-%{version}.tar.xz
